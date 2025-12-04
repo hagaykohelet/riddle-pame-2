@@ -22,7 +22,9 @@ function showStats(player){
     for (let i of player.times){
         time += i
     }
-    avg_time = time / player.times.length
+    console.log(typeof time,time);
+    
+    avg_time = time / player.times.length +1
     return{all_times:time, average_time: avg_time}
 }
 
@@ -31,3 +33,11 @@ function showStats(player){
 
 
 export  {createPlayer,addSolveTime,showStats}
+
+
+// let creat = createPlayer("hagay")
+
+
+// let r = addSolveTime(creat,Date.now())
+
+//  x =showStats(r)

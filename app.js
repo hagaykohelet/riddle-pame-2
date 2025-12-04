@@ -5,14 +5,23 @@ import {createPlayer,addSolveTime,showStats} from "./utils/create_player.js"
 
 
 
-console.log(`======welcome fo riddle game =====`);
+
+console.log(`======welcome to riddle game =====
+    1. play
+    0. exit `);
+let choice = readlineSync.question("please enter fromm menu: ")
+if (choice == 1){
 let name = readlineSync.question("please enter your name: ")
 let player = createPlayer(name)
-while(true){
+let flag = true
+while(flag = true){
     for (let i of all_riddles){
-let time = measureSolveTime(() => askRiddle(i))
-addSolveTime(player,time)
-console.log(showStats(player));
+let times = measureSolveTime(() => askRiddle(i))
+addSolveTime(player,times)
+let stats = showStats(player);
+console.log(stats);
+
+}
 }}
 
 

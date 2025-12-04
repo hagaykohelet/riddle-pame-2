@@ -23,10 +23,13 @@ export function measureSolveTime(fn) {
     fn()
     let end_time = Date.now()
     console.log(`the time is ${(end_time - statr_time)/1000} seconds`);
+    return (end_time - statr_time)/1000
 }
 
 
 
-// let x = measureSolveTime(() => askRiddle(riddle1))
+// let x = Date.now()
+
+// console.log(typeof x)
 
 

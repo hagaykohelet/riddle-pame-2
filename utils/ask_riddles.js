@@ -1,0 +1,32 @@
+import readlineSync from "readline-sync"
+
+export function askRiddle(riddleObj) {
+    console.log(`name of this riddle is: ${riddleObj.name}`);
+    console.log(riddleObj.taskDescription)
+    let flag = true
+    while (true) {
+        const answer = readlineSync.question("enter your answer: ")
+        if (answer == riddleObj.correctAnswer) {
+            console.log("correct answer!");
+            break
+        }
+        else {
+            console.log("try again");
+        }
+    }
+}
+
+
+
+export function measureSolveTime(fn) {
+    let statr_time = Date.now()
+    fn()
+    let end_time = Date.now()
+    console.log(`the time is ${(end_time - statr_time)/1000} seconds`);
+}
+
+
+
+// let x = measureSolveTime(() => askRiddle(riddle1))
+
+
